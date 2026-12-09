@@ -22,7 +22,7 @@ Competed as team MandM in the second run of NVIDIA's agentic AI challenge, on th
 **White Circle Halo Post-Training Competition** (online, Dec 2026)  
 Currently competing: post-training an open model for White Circle's Halo challenge.
 
-**The AI Summit New York** (New York City, Dec 9, 2026)  
+**The AI Summit New York** (Javits Center, New York City, Dec 9, 2026)  
 Attending the AI Summit in New York City.
 
 ---
@@ -48,7 +48,7 @@ Attending the AI Summit in New York City.
 - **NVIDIA Agent Gauntlet** (NVIDIA Developer livestream, Nov 5, 2026) — agentic AI challenge featured on the NVIDIA Developer livestream
 - **NVIDIA Agent Gauntlet, second event** (NVIDIA Developer livestream, Dec 2, 2026) — competed as team MandM in the second run of the agentic AI challenge
 - **White Circle Halo Post-Training Competition** (online, Dec 2026) — currently competing; post-training an open model
-- **The AI Summit New York** (New York City, Dec 9, 2026) — attending
+- **The AI Summit New York** (Javits Center, New York City, Dec 9, 2026) — attending
 
 ---
 
