@@ -16,6 +16,15 @@ OpenAI Codex + Oracle Database hackathon.
 **NVIDIA Agent Gauntlet** (NVIDIA Developer livestream, Nov 5, 2026)  
 Competing in NVIDIA's agentic AI challenge, featured on the NVIDIA Developer livestream.
 
+**NVIDIA Agent Gauntlet, second event** (NVIDIA Developer livestream, Dec 2, 2026)  
+Competed as team MandM in the second run of NVIDIA's agentic AI challenge, on the NVIDIA Developer livestream.
+
+**White Circle Halo Post-Training Competition** (online, Dec 2026)  
+Currently competing: post-training an open model for White Circle's Halo challenge.
+
+**The AI Summit New York** (New York City, Dec 9, 2026)  
+Attending the AI Summit in New York City.
+
 ---
 
 ## 🎤 Conferences & Events (2025–2026)
@@ -37,6 +46,9 @@ Competing in NVIDIA's agentic AI challenge, featured on the NVIDIA Developer liv
 - **Oracle AI Data Platform Hackathon** (Oracle × NVIDIA, Oracle AI World, Las Vegas, Oct 25, 2026) — built an end-to-end AI agent on the Oracle AI Data Platform
 - **Codex + Oracle Database Hackathon** (Oracle AI World, Las Vegas, Oct 28, 2026) — OpenAI Codex + Oracle Database hackathon
 - **NVIDIA Agent Gauntlet** (NVIDIA Developer livestream, Nov 5, 2026) — agentic AI challenge featured on the NVIDIA Developer livestream
+- **NVIDIA Agent Gauntlet, second event** (NVIDIA Developer livestream, Dec 2, 2026) — competed as team MandM in the second run of the agentic AI challenge
+- **White Circle Halo Post-Training Competition** (online, Dec 2026) — currently competing; post-training an open model
+- **The AI Summit New York** (New York City, Dec 9, 2026) — attending
 
 ---
 
